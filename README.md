@@ -1,6 +1,6 @@
 # Demo of GH Actions Always Pass
 
-Simple Github Actions test that always passes
+Simple Github Actions test that always passes-update
 
 ## Setup instructions
 
